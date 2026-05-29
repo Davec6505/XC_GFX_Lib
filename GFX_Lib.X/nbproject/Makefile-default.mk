@@ -101,74 +101,74 @@ endif
 # ------------------------------------------------------------------------------------
 # Rules for buildStep: compile
 ifeq ($(TYPE_IMAGE), DEBUG_RUN)
-${OBJECTDIR}/GFX.o: GFX.c  .generated_files/flags/default/ba702003cdee9074dc1d1255b9430c702387035 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
+${OBJECTDIR}/GFX.o: GFX.c  .generated_files/flags/default/15dbff160927321208e26138eb4a1531e33f2dd9 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/GFX.o.d 
 	@${RM} ${OBJECTDIR}/GFX.o 
 	${MP_CC}  $(MP_EXTRA_CC_PRE) -g -D__DEBUG   -fframe-base-loclist  -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common -MP -MMD -MF "${OBJECTDIR}/GFX.o.d" -o ${OBJECTDIR}/GFX.o GFX.c    -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  
 	
-${OBJECTDIR}/Arial8x11.o: Arial8x11.c  .generated_files/flags/default/83cb676018fd1ec6a22e06d8446a96a0d8512397 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
+${OBJECTDIR}/Arial8x11.o: Arial8x11.c  .generated_files/flags/default/2fc040075e1fb14714715b05ff8a06e14a78217c .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/Arial8x11.o.d 
 	@${RM} ${OBJECTDIR}/Arial8x11.o 
 	${MP_CC}  $(MP_EXTRA_CC_PRE) -g -D__DEBUG   -fframe-base-loclist  -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common -MP -MMD -MF "${OBJECTDIR}/Arial8x11.o.d" -o ${OBJECTDIR}/Arial8x11.o Arial8x11.c    -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  
 	
-${OBJECTDIR}/Segoe_UI.o: Segoe_UI.c  .generated_files/flags/default/9b3cf2df2f39270bbc9cf57784e364de41efb7b4 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
+${OBJECTDIR}/Segoe_UI.o: Segoe_UI.c  .generated_files/flags/default/8d0938b2451e66e513244edfea4e753def848582 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/Segoe_UI.o.d 
 	@${RM} ${OBJECTDIR}/Segoe_UI.o 
 	${MP_CC}  $(MP_EXTRA_CC_PRE) -g -D__DEBUG   -fframe-base-loclist  -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common -MP -MMD -MF "${OBJECTDIR}/Segoe_UI.o.d" -o ${OBJECTDIR}/Segoe_UI.o Segoe_UI.c    -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  
 	
-${OBJECTDIR}/Arial11x11.o: Arial11x11.c  .generated_files/flags/default/f3a810314936a294d9d72e03150705fdb3aedc77 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
+${OBJECTDIR}/Arial11x11.o: Arial11x11.c  .generated_files/flags/default/b1f030a081e255f9bc89e4043c1d330f7306d454 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/Arial11x11.o.d 
 	@${RM} ${OBJECTDIR}/Arial11x11.o 
 	${MP_CC}  $(MP_EXTRA_CC_PRE) -g -D__DEBUG   -fframe-base-loclist  -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common -MP -MMD -MF "${OBJECTDIR}/Arial11x11.o.d" -o ${OBJECTDIR}/Arial11x11.o Arial11x11.c    -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  
 	
-${OBJECTDIR}/Rockwell8x9.o: Rockwell8x9.c  .generated_files/flags/default/fd106a49bfc34d01d2d09b2f293c1718e15a5ec6 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
+${OBJECTDIR}/Rockwell8x9.o: Rockwell8x9.c  .generated_files/flags/default/e610eb1c7f5da9646ad5d810a9d6a0fec97fa8ef .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/Rockwell8x9.o.d 
 	@${RM} ${OBJECTDIR}/Rockwell8x9.o 
 	${MP_CC}  $(MP_EXTRA_CC_PRE) -g -D__DEBUG   -fframe-base-loclist  -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common -MP -MMD -MF "${OBJECTDIR}/Rockwell8x9.o.d" -o ${OBJECTDIR}/Rockwell8x9.o Rockwell8x9.c    -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  
 	
-${OBJECTDIR}/Pictures.o: Pictures.c  .generated_files/flags/default/b2a15b2b1047b3d56a0d7c99410857cd48fc3fc9 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
+${OBJECTDIR}/Pictures.o: Pictures.c  .generated_files/flags/default/509c3a5659b9c934b51ace10eae0a971cd0247ea .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/Pictures.o.d 
 	@${RM} ${OBJECTDIR}/Pictures.o 
 	${MP_CC}  $(MP_EXTRA_CC_PRE) -g -D__DEBUG   -fframe-base-loclist  -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common -MP -MMD -MF "${OBJECTDIR}/Pictures.o.d" -o ${OBJECTDIR}/Pictures.o Pictures.c    -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  
 	
 else
-${OBJECTDIR}/GFX.o: GFX.c  .generated_files/flags/default/eda504315345bafac0b94eea1227f01aa25d7218 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
+${OBJECTDIR}/GFX.o: GFX.c  .generated_files/flags/default/19ec2d6acfa801881fe49121dd4831b6774dfa8e .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/GFX.o.d 
 	@${RM} ${OBJECTDIR}/GFX.o 
 	${MP_CC}  $(MP_EXTRA_CC_PRE)  -g -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common -MP -MMD -MF "${OBJECTDIR}/GFX.o.d" -o ${OBJECTDIR}/GFX.o GFX.c    -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  
 	
-${OBJECTDIR}/Arial8x11.o: Arial8x11.c  .generated_files/flags/default/752d3b7a439dd1ad70505b508a304c68bac804df .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
+${OBJECTDIR}/Arial8x11.o: Arial8x11.c  .generated_files/flags/default/edf384b33f734ec176001b71f78fe0d127f9e2a9 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/Arial8x11.o.d 
 	@${RM} ${OBJECTDIR}/Arial8x11.o 
 	${MP_CC}  $(MP_EXTRA_CC_PRE)  -g -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common -MP -MMD -MF "${OBJECTDIR}/Arial8x11.o.d" -o ${OBJECTDIR}/Arial8x11.o Arial8x11.c    -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  
 	
-${OBJECTDIR}/Segoe_UI.o: Segoe_UI.c  .generated_files/flags/default/8baa895ac615950375a596521849706902e75ad1 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
+${OBJECTDIR}/Segoe_UI.o: Segoe_UI.c  .generated_files/flags/default/80af9fd3e28d7c4630429b20954684dfb0dad14c .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/Segoe_UI.o.d 
 	@${RM} ${OBJECTDIR}/Segoe_UI.o 
 	${MP_CC}  $(MP_EXTRA_CC_PRE)  -g -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common -MP -MMD -MF "${OBJECTDIR}/Segoe_UI.o.d" -o ${OBJECTDIR}/Segoe_UI.o Segoe_UI.c    -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  
 	
-${OBJECTDIR}/Arial11x11.o: Arial11x11.c  .generated_files/flags/default/adb1083805378aa46a534e1b2229fdde4555adf2 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
+${OBJECTDIR}/Arial11x11.o: Arial11x11.c  .generated_files/flags/default/e0256929be55fad0998b69ec1f9567883542dc4 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/Arial11x11.o.d 
 	@${RM} ${OBJECTDIR}/Arial11x11.o 
 	${MP_CC}  $(MP_EXTRA_CC_PRE)  -g -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common -MP -MMD -MF "${OBJECTDIR}/Arial11x11.o.d" -o ${OBJECTDIR}/Arial11x11.o Arial11x11.c    -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  
 	
-${OBJECTDIR}/Rockwell8x9.o: Rockwell8x9.c  .generated_files/flags/default/4d4ec2964fc16f96bc1e7713bf1b42f8d6c10817 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
+${OBJECTDIR}/Rockwell8x9.o: Rockwell8x9.c  .generated_files/flags/default/c84411e9f3be918641e47d6e31fde45f6dd798ba .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/Rockwell8x9.o.d 
 	@${RM} ${OBJECTDIR}/Rockwell8x9.o 
 	${MP_CC}  $(MP_EXTRA_CC_PRE)  -g -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common -MP -MMD -MF "${OBJECTDIR}/Rockwell8x9.o.d" -o ${OBJECTDIR}/Rockwell8x9.o Rockwell8x9.c    -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  
 	
-${OBJECTDIR}/Pictures.o: Pictures.c  .generated_files/flags/default/a7f2c657203848695529f5522bc9b743881db2ca .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
+${OBJECTDIR}/Pictures.o: Pictures.c  .generated_files/flags/default/1412906fb76c98fb3dc5b118801487b0c962cb66 .generated_files/flags/default/da39a3ee5e6b4b0d3255bfef95601890afd80709
 	@${MKDIR} "${OBJECTDIR}" 
 	@${RM} ${OBJECTDIR}/Pictures.o.d 
 	@${RM} ${OBJECTDIR}/Pictures.o 
